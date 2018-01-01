@@ -16,7 +16,7 @@ The data is for a 2-dimensional 4-class problem. (The class labels are 0–3). D
   * Note: SVM with the polynomial kernel (degree = 2/3/4, C = 10/100/500/1000) had low accuracy on clean data and hence was not used.
 3. Each file is divided randomly into training (80%) and test set(20%). Models are trained on each training set and accuracy is calculated on the noisy and clean test set as shown in tables below.
 
-![](https://ibb.co/b8xhew)
+![](https://i.imgur.com/BOLTfAB.jpg)
 
 ## Conclusions:
   * From clean test data accuracies, in above tables, we can infer that neural network is comparatively more robust to noise as compared to SVM.
